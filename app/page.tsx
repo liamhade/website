@@ -1,16 +1,29 @@
 import "./page.scss";
 
-// TODO: placeholder content, to be replaced once the design is settled.
+// TODO: placeholder, to be replaced with the real bio.
 const about = "Placeholder for info about me. A short paragraph goes here: what I do now, what I worked on before, and what I am interested in next. Three or four lines is about the right length.";
 
-const sections = [
+const projects = [
 	{
-		title: "Portfolio",
-		items: ["Project name: one line on what it does", "Project name: one line on what it does"],
+		title: "Simple Jarvis",
+		href: "https://github.com/liamhade/Simple-Jarvis",
+		desc: "A simple fullstack Windows application that connects the ChatGPT API to a QT Creator GUI.",
 	},
 	{
-		title: "Publications",
-		items: ["Paper title, journal, year"],
+		title: "PokerBot",
+		href: "https://github.com/liamhade/PokerBot",
+		desc: "A project for learning C++ by building a playable poker engine, with some exploration of Monte Carlo simulation along the way.",
+	},
+];
+
+// Rendered in AMA style: authors, title, journal, then year;volume(issue):article.
+const publications = [
+	{
+		authors: "Colville BWF, Zhao J, Hade L, Szostak JW.",
+		title: "tinyRNA-seq: an optimized approach to sequencing tiny RNAs and primitive RNA genomes.",
+		href: "https://doi.org/10.1093/nar/gkag1337",
+		journal: "Nucleic Acids Res.",
+		details: "2026;54(22):gkag1337. doi:10.1093/nar/gkag1337",
 	},
 ];
 
@@ -21,16 +34,27 @@ export default function Home() {
 				<p>{about}</p>
 			</section>
 
-			{sections.map((section) => (
-				<section className="home-section" key={section.title}>
-					<h2>{section.title}</h2>
-					<ul>
-						{section.items.map((item, idx) => (
-							<li key={idx}>{item}</li>
-						))}
-					</ul>
-				</section>
-			))}
+			<section className="home-section">
+				<h2>Portfolio</h2>
+				<ul>
+					{projects.map((project) => (
+						<li key={project.href}>
+							<a href={project.href} target="_blank" rel="noopener noreferrer">{project.title}</a>: {project.desc}
+						</li>
+					))}
+				</ul>
+			</section>
+
+			<section className="home-section">
+				<h2>Publications</h2>
+				<ul>
+					{publications.map((pub) => (
+						<li key={pub.href}>
+							{pub.authors} <a href={pub.href} target="_blank" rel="noopener noreferrer">{pub.title}</a> <cite>{pub.journal}</cite> {pub.details}
+						</li>
+					))}
+				</ul>
+			</section>
 		</>
 	);
 }

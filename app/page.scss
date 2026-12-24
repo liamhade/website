@@ -14,6 +14,19 @@
 		list-style: disc;
 	}
 
+	li {
+		overflow-wrap: anywhere;
+	}
+
+	a {
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
+
+	cite {
+		font-style: italic;
+	}
+
 	li + li {
 		margin-top: 8px;
 	}
