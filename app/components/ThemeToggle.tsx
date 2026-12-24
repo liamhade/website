@@ -1,8 +1,9 @@
 "use client";
 import "./ThemeToggle.scss";
 
-// The markup is the same in both themes and CSS flips the disc, so the server
-// and client always match.
+// The \uFE0E keeps phones from swapping in a color emoji.
+// Both icons are always rendered and CSS shows the right one, so the
+// server and client markup match no matter which theme is active.
 export default function ThemeToggle() {
 	function toggle() {
 		const root = document.documentElement;
@@ -17,7 +18,8 @@ export default function ThemeToggle() {
 
 	return (
 		<button className="theme-toggle" onClick={toggle} aria-label="Toggle dark mode" title="Toggle dark mode">
-			<span className="theme-toggle-disc" />
+			<span className="theme-toggle-moon">{"☾\uFE0E"}</span>
+			<span className="theme-toggle-sun">{"☀\uFE0E"}</span>
 		</button>
 	)
 }

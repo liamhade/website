@@ -6,7 +6,8 @@
   --background: #ffffff;
   --foreground: #000000;
   --icon-filter: grayscale(1) contrast(6);
-  --toggle-rotation: 0deg;
+  --show-in-light: inline;
+  --show-in-dark: none;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -15,7 +16,8 @@
     --background: #000000;
     --foreground: #ffffff;
     --icon-filter: grayscale(1) contrast(6) invert(1);
-    --toggle-rotation: 180deg;
+    --show-in-light: none;
+    --show-in-dark: inline;
   }
 }
 
@@ -24,7 +26,8 @@
   --background: #000000;
   --foreground: #ffffff;
   --icon-filter: grayscale(1) contrast(6) invert(1);
-  --toggle-rotation: 180deg;
+  --show-in-light: none;
+  --show-in-dark: inline;
 }
 
 @theme inline {

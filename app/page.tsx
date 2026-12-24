@@ -1,7 +1,7 @@
 import "./page.scss";
 
 // TODO: placeholder content, to be replaced once the design is settled.
-const about = "Placeholder for info about me. A short paragraph goes here: what I do now, what I worked on before, and what I am interested in next. Three or four lines is about the right length for this box.";
+const about = "Placeholder for info about me. A short paragraph goes here: what I do now, what I worked on before, and what I am interested in next. Three or four lines is about the right length.";
 
 const sections = [
 	{
@@ -17,7 +17,7 @@ const sections = [
 export default function Home() {
 	return (
 		<>
-			<section className="about" aria-label="About me">
+			<section aria-label="About me">
 				<p>{about}</p>
 			</section>
 
