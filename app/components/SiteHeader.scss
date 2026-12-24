@@ -25,6 +25,8 @@
 		display: flex;
 		width: max-content;
 		margin-left: 18px;
+		// Lets the night background show through the black parts of the logos.
+		mix-blend-mode: var(--icon-blend);
 
 		a {
 			padding: 9px;
