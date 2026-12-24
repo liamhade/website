@@ -1,0 +1,72 @@
+.site-header {
+	position: relative;
+	padding: 40px 24px 36px;
+
+	// The name is centered on its own; the icons hang off its right side.
+	.site-header-identity {
+		position: relative;
+		width: fit-content;
+		margin-inline: auto;
+	}
+
+	.site-header-name {
+		font-family: var(--font-noticia-text), Georgia, serif;
+		font-weight: 700;
+		font-size: 44px;
+		line-height: 1.2;
+		white-space: nowrap;
+	}
+
+	.site-header-socials {
+		position: absolute;
+		left: 100%;
+		top: 50%;
+		translate: 0 -50%;
+		display: flex;
+		width: max-content;
+		margin-left: 18px;
+
+		a {
+			padding: 9px;
+		}
+
+		// Reduces the logos to pure black and white, whatever their own colors.
+		img {
+			width: 26px;
+			height: 26px;
+			filter: var(--icon-filter);
+		}
+	}
+
+	.theme-toggle {
+		position: absolute;
+		top: 45px;
+		right: 32px;
+	}
+
+	// Not enough room to center the name with everything beside it.
+	@media (max-width: 640px) {
+		padding: 24px 20px;
+
+		.site-header-identity {
+			display: flex;
+			align-items: center;
+			margin-inline: 0;
+		}
+
+		.site-header-name {
+			font-size: 32px;
+		}
+
+		.site-header-socials {
+			position: static;
+			translate: none;
+			margin-left: 8px;
+		}
+
+		.theme-toggle {
+			top: 23px;
+			right: 10px;
+		}
+	}
+}

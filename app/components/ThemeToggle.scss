@@ -1,16 +1,21 @@
+// A half-filled circle that flips sides with the theme. The padding makes the
+// tap target 44px without making the circle itself any bigger.
 .theme-toggle {
-	float: right;
-	padding: 4px 12px;
-	font-size: 25px;
+	padding: 7px;
 	cursor: pointer;
-	color: var(--foreground);
 
-	// Shows the current theme: sun in light mode, moon in dark mode.
-	.theme-toggle-sun {
-		display: var(--show-in-light);
-	}
+	.theme-toggle-disc {
+		display: block;
+		width: 30px;
+		height: 30px;
+		border: 2px solid var(--foreground);
+		border-radius: 50%;
+		background: linear-gradient(90deg, var(--foreground) 50%, transparent 50%);
+		rotate: var(--toggle-rotation);
+		transition: rotate 0.3s;
 
-	.theme-toggle-moon {
-		display: var(--show-in-dark);
+		@media (prefers-reduced-motion: reduce) {
+			transition: none;
+		}
 	}
 }

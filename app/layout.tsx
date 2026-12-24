@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Noticia_Text, Pavanam } from "next/font/google";
 import "./globals.css";
-import Scene from "./components/Scene";
+import SiteHeader from "./components/SiteHeader";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const noticiaText = Noticia_Text({
+  variable: "--font-noticia-text",
+  weight: "700",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const pavanam = Pavanam({
+  variable: "--font-pavanam",
+  weight: "400",
   subsets: ["latin"],
 });
 
@@ -34,9 +36,10 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${noticiaText.variable} ${pavanam.variable} antialiased`}
       >
-        <Scene>{children}</Scene>
+        <SiteHeader />
+        <main className="page">{children}</main>
       </body>
     </html>
   );

@@ -1,8 +1,8 @@
 "use client";
 import "./ThemeToggle.scss";
 
-// Both icons are always rendered and CSS shows the right one, so the
-// server and client markup match no matter which theme is active.
+// The markup is the same in both themes and CSS flips the disc, so the server
+// and client always match.
 export default function ThemeToggle() {
 	function toggle() {
 		const root = document.documentElement;
@@ -17,8 +17,7 @@ export default function ThemeToggle() {
 
 	return (
 		<button className="theme-toggle" onClick={toggle} aria-label="Toggle dark mode" title="Toggle dark mode">
-			<span className="theme-toggle-moon">☾</span>
-			<span className="theme-toggle-sun">☀</span>
+			<span className="theme-toggle-disc" />
 		</button>
 	)
 }
