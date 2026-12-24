@@ -1,6 +1,6 @@
 import "./page.scss";
 
-const about = "I’m a software engineer at Dover Corporation, where I implement agentic solutions for pharmaceutical and manufacturing products. Prior to that, I studied Computer Science at the University of Chicago (switching from my original major of Physics my freshman year) and worked in The Szostak Lab helping to quantify methodological bias in short RNA sequencing procedures. My current interests are in integrating AI to accelerate scientific research in the biological sciences.";
+const about = "I’m a software engineer at Dover Corporation, where I build AI agents for pharmaceutical and manufacturing products. Before that, I studied computer science at the University of Chicago and worked in the Szostak Lab, where I quantified methodological bias in short-RNA sequencing. I’m currently interested in using AI to accelerate research in the biological sciences.";
 
 const projects = [
 	{
