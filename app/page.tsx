@@ -1,7 +1,6 @@
 import "./page.scss";
 
-// TODO: placeholder, to be replaced with the real bio.
-const about = "Placeholder for info about me. A short paragraph goes here: what I do now, what I worked on before, and what I am interested in next. Three or four lines is about the right length.";
+const about = "I’m a software engineer at Dover Corporation, where I implement agentic solutions for pharmaceutical and manufacturing products. Prior to that, I studied Computer Science at the University of Chicago (switching from my original major of Physics my freshman year) and worked in The Szostak Lab helping to quantify methodological bias in short RNA sequencing procedures. My current interests are in integrating AI to accelerate scientific research in the biological sciences.";
 
 const projects = [
 	{
