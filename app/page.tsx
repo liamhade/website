@@ -4,6 +4,11 @@ const about = "I’m a software engineer at Dover Corporation, where I build AI 
 
 const projects = [
 	{
+		title: "Enishi",
+		href: "https://enishi.network",
+		desc: "A job search and networking agent that takes your background or resume and returns a ranked list of open roles, with people to reach out to at each company.",
+	},
+	{
 		title: "Simple Jarvis",
 		href: "https://github.com/liamhade/Simple-Jarvis",
 		desc: "A simple fullstack Windows application that connects the ChatGPT API to a QT Creator GUI.",
